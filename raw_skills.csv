@@ -1,0 +1,7 @@
+role,skills
+Data Scientist,"python, machine learning, deep learning, statistics, pandas, numpy, sql, scikit-learn, tensorflow, keras, data visualization, r, data cleaning, jupyter notebooks"
+DevOps Engineer,"docker, kubernetes, aws, terraform, ci/cd, git, linux, bash, ansible, jenkins, prometheus, grafana, cloud computing, scripting, shell"
+Backend Developer,"python, django, fastapi, databases, sql, postgresql, rest api, docker, redis, git, nodejs, go, java, spring boot, microservices, mongodb, system design, authentication"
+Frontend Developer,"html, css, javascript, typescript, react, vue, angular, tailwindcss, webpack, git, npm, frontend, sass, next.js, responsive design, dom manipulation"
+Cyber Security Analyst,"penetration testing, cryptography, network security, wireshark, firewall, linux, vulnerability assessment, threat intelligence, metasploit, owasp, incident response, security auditing"
+Cloud Architect,"aws, azure, gcp, cloud architecture, serverless, microservices, terraform, networking, security, kubernetes, load balancing, system design, disaster recovery"
